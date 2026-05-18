@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "WebFetch(domain:docs.claude.com)",
+      "Bash(export PATH=\"$HOME/.local/bin:$PATH\")",
+      "Bash(mkdir -p ~/.claude/agents ~/.claude/skills/_schemas ~/.claude/scripts/trading ~/.claude/trading/ideas ~/.claude/trading/theses ~/.claude/trading/cache)",
+      "Bash(uv init *)",
+      "Bash(uv add *)",
+      "Bash(uv run *)"
+    ]
+  }
+}

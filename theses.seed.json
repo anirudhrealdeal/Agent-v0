@@ -1,0 +1,281 @@
+{
+  "version": "0.1",
+  "created_at": "2026-05-18",
+  "note": "Starter list of 12 candidate sub-vertical theses. Trim to 6-8 in the Phase 0 workshop. Each survivor needs a named champion before activation. status=draft until then.",
+  "theses": [
+    {
+      "thesis_id": "hc-ambient-clinical-docs",
+      "vertical": "healthcare",
+      "title": "Ambient clinical documentation & workflow agents",
+      "description": "Real-time ambient transcription producing structured EHR-ready notes, plus the adjacent workflow layer (orders, referrals, prior auth) driven by the same recording.",
+      "keywords": ["ambient AI", "clinical documentation", "EHR", "scribe", "Epic", "Cerner", "Athenahealth", "physician workflow"],
+      "must_have": [
+        "Real-time ambient capture",
+        "Structured output mapped to EHR schema",
+        "Live or in-development integration with Epic, Oracle Cerner, Athenahealth, or Meditech",
+        "Clinician time-savings data",
+        "HIPAA-compliant architecture"
+      ],
+      "must_not": [
+        "Generic transcription with no EHR integration",
+        "Consumer-facing scribes",
+        "No clinical pilots"
+      ],
+      "rationale": "Post-Nuance/DAX, this is the most validated AI-in-medicine wedge. Look for the next layer that closes the loop on orders/referrals/auth, not just notes.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "hc-rcm-prior-auth-denials",
+      "vertical": "healthcare",
+      "title": "AI revenue cycle, prior auth, and denials automation",
+      "description": "AI agents handling coding, claims submission, prior authorization, denial appeals, and payer-provider correspondence end-to-end.",
+      "keywords": ["RCM", "prior authorization", "claims denials", "medical coding", "payer", "provider", "AR days"],
+      "must_have": [
+        "Named provider or payer paying customer (not just pilot)",
+        "Measured economic impact (denial rate, days-in-AR, auth turnaround)",
+        "Integration with major EHR or clearinghouse",
+        "Clear stance on responsibility/liability for AI-generated submissions"
+      ],
+      "must_not": [
+        "Traditional RCM vendor with AI rebrand",
+        "No measurable ROI",
+        "Consulting-services-disguised-as-software"
+      ],
+      "rationale": "Payer-provider friction is structurally growing. Prior auth automation is accelerating into 2026 as payers themselves deploy AI, creating an arms race.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "hc-next-gen-imaging-dx",
+      "vertical": "healthcare",
+      "title": "Next-gen AI medical imaging & diagnostics",
+      "description": "Foundation-model or multi-modal imaging AI that opens claims unavailable to the previous narrow-CADx generation — rare disease detection, multi-modality fusion, longitudinal change, underserved specialties.",
+      "keywords": ["medical imaging", "radiology AI", "pathology AI", "ophthalmology AI", "foundation model", "510(k)", "De Novo", "PMA", "CADx"],
+      "must_have": [
+        "FDA 510(k) cleared, De Novo path, or PMA with credible timeline",
+        "Novel modality OR underserved clinical specialty",
+        "Published clinical accuracy evidence",
+        "Reimbursement pathway (CPT, NTAP, or self-pay)"
+      ],
+      "must_not": [
+        "Me-too radiology AI on commodity conditions",
+        "No regulatory or reimbursement differentiation"
+      ],
+      "rationale": "Foundation models unlock claims narrow-CADx couldn't make. FDA's framework for AI/ML SaMD has matured enough to make this investable.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "hc-ai-native-specialty-care",
+      "vertical": "healthcare",
+      "title": "AI-native specialty care delivery",
+      "description": "Care-delivery companies where AI is the core product (assessment, triage, treatment planning, asynchronous care) — mental health, MSK, dermatology, cardiology subspecialties.",
+      "keywords": ["specialty care", "mental health AI", "MSK", "dermatology", "asynchronous care", "SaMD", "outcomes"],
+      "must_have": [
+        "Clinical AI as the primary product (not a feature)",
+        "FDA pathway or Class II SaMD strategy where appropriate",
+        "Named provider network or employer/payer partnerships",
+        "Clinical outcomes evidence"
+      ],
+      "must_not": [
+        "Pure telehealth without AI differentiation",
+        "Consumer wellness apps",
+        "Coaching-only models",
+        "No clinical validation"
+      ],
+      "rationale": "Specialty care has the right shape for AI-native delivery: episodic, structured assessments, measurable outcomes, willing payers. Mental health and MSK have the strongest 2025-26 traction.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "ls-drug-discovery-bottleneck",
+      "vertical": "life_sciences",
+      "title": "AI drug discovery, bottleneck-specific",
+      "description": "Companies attacking a specific drug-discovery bottleneck (PK/PD, ADMET, formulation, bispecifics, antibody discovery for hard targets, induced proximity, RNA structure) — not generalist target-ID platforms.",
+      "keywords": ["drug discovery", "ADMET", "PK/PD", "bispecifics", "antibody", "induced proximity", "RNA", "preclinical"],
+      "must_have": [
+        "A specific bottleneck stated as the wedge",
+        "Wet-lab integration OR validated in-silico outputs replicated by a partner",
+        "Named pharma partnership, in-house pipeline asset, or licensed-out program"
+      ],
+      "must_not": [
+        "Generalist 'AI does drug discovery' platform",
+        "Pure generative chemistry with no biological validation",
+        "No team members with drug-development experience"
+      ],
+      "rationale": "Post-2023/24 AI-biotech reckoning, capital is concentrating on companies that own a specific bottleneck rather than the whole pipeline.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "ls-clinical-trials-ops",
+      "vertical": "life_sciences",
+      "title": "AI for clinical trials operations",
+      "description": "AI agents for patient recruitment, site selection, protocol optimization, retention, AE monitoring, cross-site data harmonization.",
+      "keywords": ["clinical trials", "patient recruitment", "site selection", "decentralized trials", "CRO", "sponsor"],
+      "must_have": [
+        "Named CRO or sponsor relationship (paid pilot or commercial)",
+        "Operational integration (not just an EHR-based patient finder)",
+        "Measurable impact on trial timeline, cost, or retention"
+      ],
+      "must_not": [
+        "Pure CRO with AI veneer",
+        "EHR-only patient matchers with no operational layer",
+        "Non-clinical RWE players"
+      ],
+      "rationale": "Clinical trials are the largest preventable cost in biotech. AI operating inside the trial — not at its edges — is where unit economics break favorably.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "ls-biomanufacturing",
+      "vertical": "life_sciences",
+      "title": "AI for biomanufacturing & bioprocess development",
+      "description": "AI applied to upstream/downstream bioprocessing, cell-line development, fermentation optimization, continuous bioprocessing, analytical method development.",
+      "keywords": ["bioprocess", "biomanufacturing", "CDMO", "fermentation", "cell line", "continuous bioprocessing", "GLP-1"],
+      "must_have": [
+        "AI applied to a specific bioprocess step",
+        "Lab integration with real wet-lab data (not synthetic)",
+        "Named CDMO, biopharma, or bio-industrial customer",
+        "Team with bioprocess engineering depth"
+      ],
+      "must_not": [
+        "General-purpose lab automation without bio domain expertise",
+        "LIMS/ELN vendor with AI rebranding"
+      ],
+      "rationale": "GLP-1 supply crunch and the broader biologics capex super-cycle have made bioprocess optimization a CFO-level priority. Underbuilt relative to drug-discovery AI.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "ls-multiomics-liquidbx-interpretation",
+      "vertical": "life_sciences",
+      "title": "AI interpretation for multi-omics & liquid biopsy",
+      "description": "Interpretation-layer software on multi-omic panels (genomics + proteomics + metabolomics) or liquid biopsy data — turning a panel into a clinical decision.",
+      "keywords": ["multi-omics", "liquid biopsy", "MRD", "proteomics", "genomics", "metabolomics", "LDT", "MolDx"],
+      "must_have": [
+        "Clinical validation studies underway or completed",
+        "Payer reimbursement strategy (LCD, MolDx, private payer)",
+        "Defined clinical use case (oncology MRD, transplant monitoring, etc.)",
+        "Regulatory plan (LDT or 510(k))"
+      ],
+      "must_not": [
+        "LDT without clinical evidence",
+        "Single-omic ML with no clear clinical hook",
+        "Pure bioinformatics SaaS for researchers"
+      ],
+      "rationale": "Sequencing and proteomics costs have fallen enough that interpretation is now the value-capture point. Reimbursement is the gating constraint.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "fs-specialty-insurance-underwriting",
+      "vertical": "financial_services",
+      "title": "AI underwriting for specialty insurance & reinsurance",
+      "description": "AI underwriting in non-commodity lines: cyber, climate/parametric, specialty commercial, marine, aviation, professional liability, reinsurance.",
+      "keywords": ["specialty insurance", "reinsurance", "cyber insurance", "parametric", "MGA", "underwriting", "loss ratio"],
+      "must_have": [
+        "Named carrier, MGA, or reinsurance customer (not 'in discussions')",
+        "Demonstrable loss-ratio or combined-ratio impact",
+        "Data assets beyond commodity third-party feeds",
+        "Team with specialty underwriting depth"
+      ],
+      "must_not": [
+        "P&C personal lines (commodity)",
+        "Generic 'AI for insurance' horizontal platforms",
+        "Pure data vendors with no underwriting workflow"
+      ],
+      "rationale": "Specialty lines are where AI actually beats actuarial tradition (sparse, heterogeneous, fast-evolving risk). Reinsurance opening to AI in 2025-26.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "fs-regtech-kyc-aml-agents",
+      "vertical": "financial_services",
+      "title": "RegTech AI agents (KYC/AML, transaction monitoring, sanctions, fraud)",
+      "description": "Agentic compliance workflow software — alert triage, SAR drafting, sanctions screening, perpetual KYC, fraud investigation — not rules-engine 2.0.",
+      "keywords": ["KYC", "AML", "BSA", "transaction monitoring", "SAR", "sanctions", "model risk", "SR 11-7", "compliance"],
+      "must_have": [
+        "Agentic workflow (LLM agents executing multi-step decisions with human review)",
+        "Bank, fintech, or crypto-exchange customer",
+        "Analyst time-savings evidence",
+        "Clear position on model risk management (SR 11-7) and explainability"
+      ],
+      "must_not": [
+        "Rules-engine vendors with 'AI' branding",
+        "Horizontal GRC platforms without ops automation",
+        "Consumer-side fraud tools with no enterprise wedge"
+      ],
+      "rationale": "BSA/AML burden on banks is growing and analyst headcount can't keep up. 2025-26 is the first year LLM agents are reliable enough for tier-1 compliance ops with appropriate oversight.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "fs-capital-markets-workflow",
+      "vertical": "financial_services",
+      "title": "AI workflow for capital markets (sell-side, buy-side, PE)",
+      "description": "AI agents inside institutional workflow — equity/credit research synthesis, deal screening, IB pitch automation, LP reporting, PE diligence — not retail trading.",
+      "keywords": ["sell-side research", "investment banking", "private equity", "buy-side", "deal screening", "LP reporting", "SOC2"],
+      "must_have": [
+        "Named institutional customer (bulge-bracket bank, asset manager, PE/VC firm)",
+        "SOC2 Type II in place or in progress",
+        "Data governance story (no leakage across tenants)",
+        "A specific workflow being replaced or augmented"
+      ],
+      "must_not": [
+        "Retail trading copilots",
+        "Robo-advisors",
+        "General-purpose chatbots positioned as 'for finance'"
+      ],
+      "rationale": "Bulge-bracket banks and PE firms are actively buying AI workflow software in 2025-26 budget cycles. The wedge is workflow-specific software with deep data-governance discipline.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    },
+    {
+      "thesis_id": "fs-specialty-embedded-credit",
+      "vertical": "financial_services",
+      "title": "AI for specialty lending & embedded credit",
+      "description": "AI underwriting or servicing for underserved credit segments: SMB, gig economy, supply chain finance, healthcare receivables financing, embedded BNPL operations, agricultural lending.",
+      "keywords": ["specialty lending", "embedded finance", "SMB credit", "supply chain finance", "BNPL", "agricultural lending"],
+      "must_have": [
+        "Proven unit economics (not just origination volume)",
+        "Partner-of-record lender or in-house balance sheet",
+        "AI as core to underwriting/servicing",
+        "Data assets that are hard to replicate"
+      ],
+      "must_not": [
+        "Subprime consumer / payday-adjacent",
+        "Generic credit-scoring SaaS for prime borrowers",
+        "Pure origination shop with no servicing tech"
+      ],
+      "rationale": "Specialty credit segments need AI to make unit economics work at smaller average-loan sizes. Embedded finance has matured enough that vertical-specific lenders are now the capital-attracting layer.",
+      "status": "draft",
+      "champion": null,
+      "last_reviewed_at": null,
+      "next_review_at": null
+    }
+  ]
+}
